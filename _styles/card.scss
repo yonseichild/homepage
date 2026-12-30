@@ -27,6 +27,36 @@
   // box-shadow: var(--shadow);
 }
 
+.ongoing-projects {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 24px;
+  margin: 40px 0;
+}
+
+.ongoing-projects > .card {
+  flex: 1 1 265px;
+  min-width: 0;
+  max-width: 350px;
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+.ongoing-projects .card-image {
+  width: 100%;
+}
+
+.ongoing-projects .card-image img {
+  display: block;
+  aspect-ratio: 210 / 297;
+  object-fit: contain;
+}
+
+.ongoing-projects .card-title {
+  word-break: keep-all;
+}
+
 .card-text {
   display: inline-flex;
   justify-content: flex-start;

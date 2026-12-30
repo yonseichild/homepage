@@ -20,7 +20,9 @@ nav:
 
 ## 진행 중인 연구 Ongoing study
 
+<div class="ongoing-projects">
 {% include list.html component="card" data="projects" filter="group == 'featured'" %}
+</div>
 
 {% include section.html %}
 
